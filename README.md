@@ -1,16 +1,24 @@
-# flutter_application_1
+# Biro Jasa Pro App
 
-A new Flutter project.
+Aplikasi manajemen layanan Biro Jasa yang dibangun menggunakan Flutter. Project ini mencakup fitur login dengan keamanan berbasis role (Admin & User).
 
-## Getting Started
+## 🚀 Fitur Utama
+* **Multi-Role Login**: Membedakan hak akses antara Administrator dan User biasa.
+* **UI Premium**: Desain responsif dengan background dinamis dan overlay modern.
+* **Input Validation**: Keamanan dasar untuk mencegah input kosong saat login.
 
-This project is a starting point for a Flutter application.
+## 🔑 Kredensial Login
+Gunakan akun berikut untuk mencoba aplikasi:
 
-A few resources to get you started if this is your first Flutter project:
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| **Admin** | admin | admin123 |
+| **User** | user | user123 |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Cara Menjalankan
+1. Clone repositori ini.
+2. Jalankan `flutter pub get` di terminal.
+3. Jalankan aplikasi dengan `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+**Developed by William Emanuel**
